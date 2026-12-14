@@ -62,7 +62,9 @@ Apri un look e scegli **Scatta codice** per leggere un cartellino o **Foto look*
 
 Tocca un articolo per modificare la descrizione o il codice MPC. Per i codici inseriti con OCR, la scheda mostra la foto del cartellino e il dettaglio del codice prima delle tre letture. Tocca una delle immagini per aprirla a schermo intero. Premi **2×** per ingrandirla e trascina l'immagine per esaminarla. Le anteprime sono disponibili quando lo storico sul PC conserva le immagini associate all'articolo.
 
-Quando vedi il cartellino, confronta il codice con quello stampato e salva eventuali modifiche con **Codice verificato? Salva.** Il pulsante non aggiunge il codice al database.
+Confronta il codice con il cartellino e tocca **Codice verificato? Salva.** anche se il valore è già giusto. Quando il PC conferma il salvataggio, la cella MPC diventa bianca in Excel e sul telefono compare **Verificato manualmente**. Sul PC trovi la stessa dicitura passando il mouse sulla cella nell'anteprima.
+
+Il codice deve avere una struttura valida. La conferma vale solo per quell'articolo e non aggiunge codici al database. Un successivo controllo della Gestione linea può evidenziare di nuovo l'articolo. Con **Indietro** sul PC puoi annullare la conferma.
 
 Per riordinare tieni premuta la riga finché si solleva. Trascinala tra gli altri articoli e rilascia per salvare sul PC. Se la lista è lunga, avvicina il dito al bordo superiore o inferiore per scorrere. Puoi anche toccare la riga e scegliere **Sposta articolo**.
 
