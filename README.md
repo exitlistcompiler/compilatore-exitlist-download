@@ -22,12 +22,24 @@ Il compilatore riconosce stagione e linea dal codice. Per il confronto carica le
 
 ## Usare il telefono
 
-1. Collega il PC e il telefono a una rete privata che consenta ai dispositivi di comunicare.
-2. Sul PC apri una lista e premi **Collega telefono**. Inquadra il QR e apri il link nel browser. In caso di avviso sul certificato locale, confronta indirizzo e impronta SHA-256 con quelli sul PC prima di procedere.
-3. Apri un look e scegli **Scatta codice** per leggere un cartellino o **Foto look** per sostituire la foto. Controlla l'anteprima e premi **Invia al PC**.
-4. Sul PC premi **Apri foto** per trovare i JPEG nella cartella `Foto`, suddivisi per lista e posizione del look al momento dell'invio. Ogni invio crea un file distinto. Annullare la modifica in Excel lascia il JPEG in archivio.
+Apri una lista sul PC e premi **Collega telefono**. Scegli la rete e inquadra il QR con il telefono. Se il browser segnala il certificato locale, confronta indirizzo e impronta SHA-256 con quelli mostrati sul PC prima di proseguire. Il QR dà accesso alla lista e va tenuto privato.
 
-Tieni il programma aperto e condividi il QR solo con chi può modificare la lista. Premi **Interrompi collegamento** al termine. La sessione termina anche al cambio lista o dopo 45 minuti di inattività.
+### Fuori casa con Tailscale
+
+1. Attiva [Tailscale su entrambi i dispositivi](https://tailscale.com/docs/how-to/connect-to-devices) nella stessa rete privata, con accesso consentito dal telefono al PC. Se lo hai attivato dopo aver aperto il pannello, premi **Interrompi collegamento** e riapri **Collega telefono**.
+2. Scegli **Tailscale · anche fuori casa**. Prima di uscire inquadra il QR e verifica che si apra il lookbook. Per provare il collegamento a distanza, apri un look con i dati mobili e il Wi-Fi del telefono spento.
+3. Per ritrovare la pagina anche se chiudi la scheda, attiva **Ricorda su questo telefono** su un dispositivo fidato e salva la pagina nei preferiti dello stesso browser. Evita la navigazione privata.
+4. Lascia il compilatore aperto sul PC con Tailscale connesso. Puoi nascondere la finestra del QR. Il primo telefono abbinato può modificare la lista attiva. Se la cambi sul PC, premi **Aggiorna** sul telefono.
+
+Il collegamento Tailscale resta attivo senza scadenza per inattività. Premi **Interrompi collegamento** o chiudi il compilatore per revocarlo. Per una nuova sessione inquadra il nuovo QR e aggiorna il preferito. L'app lascia invariate le impostazioni del PC. Usa solo dispositivi e reti autorizzati per i dati di lavoro.
+
+### Sulla stessa rete locale
+
+Scegli il Wi-Fi privato o un hotspot che consenta ai due dispositivi di comunicare. Questa modalità si chiude al cambio lista o dopo 45 minuti di inattività.
+
+### Foto e cartellini
+
+Apri un look e scegli **Scatta codice** per leggere un cartellino o **Foto look** per sostituire la foto. Controlla l'anteprima e premi **Invia al PC**. Sul PC premi **Apri foto** per trovare i JPEG in `Foto`, suddivisi per lista e posizione del look al momento dell'invio. Ogni invio crea un file distinto. Annullare la modifica in Excel lascia il JPEG in archivio.
 
 ## Aggiornamenti
 
