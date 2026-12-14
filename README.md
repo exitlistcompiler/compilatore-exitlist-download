@@ -39,7 +39,16 @@ Per disattivare il ripristino o cambiare telefono, apri il pannello **Telefono**
 
 Scegli il Wi-Fi privato o un hotspot che consenta ai due dispositivi di comunicare. Questa modalità si chiude al cambio lista o dopo 45 minuti di inattività.
 
-### Riordinare e rinominare i look
+### Gestire i look dal telefono
+
+Tocca **Aggiungi look** nella galleria per aprire una nuova scheda in fondo alla lista.
+
+Per togliere un look, aprilo e tocca **Svuota o elimina look** sotto gli articoli. Scegli un'opzione e conferma.
+
+- **Svuota e mantieni la scheda** toglie gli articoli e ripristina la foto NEW LOOK. Il nome e la posizione restano invariati.
+- **Elimina la scheda dal lookbook** rimuove il look da Excel. I successivi salgono di una posizione insieme ad articoli, foto e note. I nomi personalizzati restano invariati. Se rimane una sola scheda puoi svuotarla.
+
+Per annullare l'ultima operazione usa **Indietro** sul PC.
 
 Nella galleria, cancella l'eventuale ricerca e tieni premuta la scheda del look finché si solleva. Trascinala nella nuova posizione. Avvicina il dito al bordo per scorrere e rilascialo per salvare l'ordine in Excel. La foto e gli articoli seguono il look.
 
@@ -52,6 +61,8 @@ Apri un look e scegli **Scatta codice** per leggere un cartellino o **Foto look*
 ### Controllare e riordinare gli articoli
 
 Tocca un articolo per modificare la descrizione o il codice MPC. Per i codici inseriti con OCR, la scheda mostra la foto del cartellino e il dettaglio del codice prima delle tre letture. Tocca una delle immagini per aprirla a schermo intero. Premi **2×** per ingrandirla e trascina l'immagine per esaminarla. Le anteprime sono disponibili quando lo storico sul PC conserva le immagini associate all'articolo.
+
+Quando vedi il cartellino, confronta il codice con quello stampato e salva eventuali modifiche con **Codice verificato? Salva.** Il pulsante non aggiunge il codice al database.
 
 Per riordinare tieni premuta la riga finché si solleva. Trascinala tra gli altri articoli e rilascia per salvare sul PC. Se la lista è lunga, avvicina il dito al bordo superiore o inferiore per scorrere. Puoi anche toccare la riga e scegliere **Sposta articolo**.
 
