@@ -18,7 +18,13 @@ Il link resta lo stesso quando viene pubblicato un aggiornamento. Il download no
 
 Il pacchetto contiene i modelli OCR e i componenti necessari. Puoi compilare le liste anche senza Excel installato. Le letture OCR avvengono sul PC.
 
-Il compilatore riconosce stagione e linea dal codice. Per il confronto carica le Gestioni linea pertinenti. Sono supportate sia le colonne Codice/Colore sia MP/Codice Colore.
+## Importare i file Excel
+
+In **Strumenti → Carica Gestione linea o offerta** scegli un file Excel con una colonna **Codice**, **Codice articolo** o **MP** e una colonna **Colore**, **Variante Colore** o **Codice Colore**. Il compilatore ricava stagione e linea dai codici e riconosce anche i modelli con una lettera in quinta posizione.
+
+Se alcune righe sono incomplete o ambigue, nel registro trovi il totale delle righe escluse e il motivo delle prime dieci. Le varianti valide aggiornano il catalogo per le collezioni interessate. Puoi usare **Indietro** per ripristinare il catalogo precedente.
+
+Con **Lista → Carica lista** puoi aprire direttamente un Lookbook già compilato. Se i separatori mancano o ci sono righe vuote in eccesso tra i look, il compilatore riallinea i blocchi riconoscibili nella copia di lavoro, anche quando sono già presenti i fogli tecnici. Il file originale rimane invariato.
 
 ## Usare il telefono
 
