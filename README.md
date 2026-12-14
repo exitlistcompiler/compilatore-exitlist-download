@@ -41,6 +41,12 @@ Scegli il Wi-Fi privato o un hotspot che consenta ai due dispositivi di comunica
 
 Apri un look e scegli **Scatta codice** per leggere un cartellino o **Foto look** per sostituire la foto. Controlla l'anteprima e premi **Invia al PC**. Sul PC premi **Apri foto** per trovare i JPEG in `Foto`, suddivisi per lista e posizione del look al momento dell'invio. Ogni invio crea un file distinto. Annullare la modifica in Excel lascia il JPEG in archivio.
 
+### Controllare e riordinare gli articoli
+
+Tocca un articolo per modificare la descrizione o il codice MPC. Per i codici inseriti con OCR, la scheda mostra la foto del cartellino e il dettaglio del codice prima delle tre letture. Tocca una delle immagini per aprirla a schermo intero. Premi **2×** per ingrandirla e trascina l'immagine per esaminarla. Le anteprime sono disponibili quando lo storico sul PC conserva le immagini associate all'articolo.
+
+Per riordinare tieni premuta la riga finché si solleva. Trascinala tra gli altri articoli e rilascia per salvare sul PC. Se la lista è lunga, avvicina il dito al bordo superiore o inferiore per scorrere. Puoi anche toccare la riga e scegliere **Sposta articolo**.
+
 ## Aggiornamenti
 
 Completa i lavori in coda, chiudi l'app e conserva una copia di sicurezza dell'intera cartella. Estrai lo ZIP in una cartella nuova. Prima di aprire il programma copia accanto all'eseguibile le tue cartelle `dati`, `runtime` e, se presente, `Foto`. In questo modo conservi liste, Gestioni linea, impostazioni e scatti.
