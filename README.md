@@ -28,14 +28,22 @@ Apri una lista sul PC e premi **Collega telefono**. Scegli la rete e inquadra il
 
 1. Attiva [Tailscale su entrambi i dispositivi](https://tailscale.com/docs/how-to/connect-to-devices) nella stessa rete privata, con accesso consentito dal telefono al PC. Se lo hai attivato dopo aver aperto il pannello, premi **Interrompi collegamento** e riapri **Collega telefono**.
 2. Scegli **Tailscale · anche fuori casa**. Prima di uscire inquadra il QR e verifica che si apra il lookbook. Per provare il collegamento a distanza, apri un look con i dati mobili e il Wi-Fi del telefono spento.
-3. Per ritrovare la pagina anche se chiudi la scheda, attiva **Ricorda su questo telefono** su un dispositivo fidato e salva la pagina nei preferiti dello stesso browser. Evita la navigazione privata.
-4. Lascia il compilatore aperto sul PC con Tailscale connesso. Puoi nascondere la finestra del QR. Il primo telefono abbinato può modificare la lista attiva. Se la cambi sul PC, premi **Aggiorna** sul telefono.
+3. Attiva **Ricorda su questo telefono** su un dispositivo fidato e salva la pagina nei preferiti dello stesso browser. Evita la navigazione privata. Se arrivi da una versione precedente alla 1.1.4, esegui questo primo abbinamento con il nuovo QR e sostituisci il vecchio preferito.
+4. Quando riapri il compilatore, attendi **Telefono · Tailscale** e apri il preferito. Il primo telefono abbinato può modificare la lista attiva. Se la cambi sul PC, premi **Aggiorna** sul telefono.
 
-Il collegamento Tailscale resta attivo senza scadenza per inattività. Premi **Interrompi collegamento** o chiudi il compilatore per revocarlo. Per una nuova sessione inquadra il nuovo QR e aggiorna il preferito. L'app lascia invariate le impostazioni del PC. Usa solo dispositivi e reti autorizzati per i dati di lavoro.
+Il collegamento funziona mentre il PC è acceso, il compilatore è aperto e Tailscale è attivo su entrambi i dispositivi. Chiudendo il programma sospendi l'accesso. Alla riapertura il PC recupera l'abbinamento dalla cartella `runtime` con lo stesso account Windows. Puoi nascondere la finestra del QR.
+
+Per disattivare il ripristino o cambiare telefono, apri il pannello **Telefono** sul PC e premi **Revoca abbinamento**. Se hai cancellato i dati del browser puoi inquadrare di nuovo il QR sul telefono abbinato. Se gli indirizzi Tailscale sono cambiati, revoca l'abbinamento e creane uno nuovo. Usa solo dispositivi e reti autorizzati per i dati di lavoro.
 
 ### Sulla stessa rete locale
 
 Scegli il Wi-Fi privato o un hotspot che consenta ai due dispositivi di comunicare. Questa modalità si chiude al cambio lista o dopo 45 minuti di inattività.
+
+### Riordinare e rinominare i look
+
+Nella galleria, cancella l'eventuale ricerca e tieni premuta la scheda del look finché si solleva. Trascinala nella nuova posizione. Avvicina il dito al bordo per scorrere e rilascialo per salvare l'ordine in Excel. La foto e gli articoli seguono il look.
+
+Per cambiare il nome, apri il look, tocca la matita accanto al titolo e premi **Salva sul PC**.
 
 ### Foto e cartellini
 
