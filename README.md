@@ -22,7 +22,9 @@ Il pacchetto contiene i modelli OCR e i componenti necessari. Puoi compilare le 
 
 In **Strumenti → Carica Gestione linea o offerta** scegli un file Excel con una colonna **Codice**, **Codice articolo** o **MP** e una colonna **Colore**, **Variante Colore** o **Codice Colore**. Il compilatore ricava stagione e linea dai codici e riconosce anche i modelli con una lettera in quinta posizione.
 
-Se alcune righe sono incomplete o ambigue, nel registro trovi il totale delle righe escluse e il motivo delle prime dieci. Le varianti valide aggiornano il catalogo per le collezioni interessate. Puoi usare **Indietro** per ripristinare il catalogo precedente.
+Puoi caricare più consegne della stessa stagione e linea in qualsiasi ordine. Usa nomi diversi per le consegne complementari e lo stesso nome per aggiornare una consegna. L’app cerca l’intero MPC in tutti i file pertinenti e conta una sola volta le varianti duplicate. Per aggiornare i colori della lista aperta, usa **Strumenti → Controlla codici della lista**.
+
+Se alcune righe sono incomplete o ambigue, nel registro trovi il totale delle righe escluse e il motivo delle prime dieci. Puoi usare **Indietro** per ripristinare il catalogo precedente.
 
 Con **Lista → Carica lista** puoi aprire direttamente un Lookbook già compilato. Se i separatori mancano o ci sono righe vuote in eccesso tra i look, il compilatore riallinea i blocchi riconoscibili nella copia di lavoro, anche quando sono già presenti i fogli tecnici. Il file originale rimane invariato.
 
