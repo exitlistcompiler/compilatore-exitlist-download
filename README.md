@@ -28,9 +28,17 @@ Se alcune righe sono incomplete o ambigue, nel registro trovi il totale delle ri
 
 Con **Lista → Carica lista** puoi aprire direttamente un Lookbook già compilato. Se i separatori mancano o ci sono righe vuote in eccesso tra i look, il compilatore riallinea i blocchi riconoscibili nella copia di lavoro, anche quando sono già presenti i fogli tecnici. Il file originale rimane invariato.
 
+## Gestire le fonti e confermare i verdi
+
+Apri **Catalogo** per vedere i file in uso. Seleziona un file e scegli **Rimuovi dal database** per disattivare quella fonte e le aggiunte manuali associate. L’originale e le liste restano intatti. Puoi annullare con **Indietro**. Dopo una modifica al catalogo, ripeti **Controlla codici**.
+
+Un MPC giallo da OCR passa al verde chiaro quando ha una struttura valida e coincide esattamente con una variante dei file caricati. Passa il mouse sulla cella per consultare le letture e la foto, se disponibile.
+
+Usa **Conferma verdi del look** nel look aperto o **Conferma verdi della lista** dalla galleria. Entrambe le opzioni sono anche in **Strumenti**. Solo i verdi diventano bianchi e risultano verificati manualmente. Le letture restano nelle note.
+
 ## Esportare le foto dei look
 
-Apri la lista e premi **Esporta foto** accanto a **Esporta Excel**. Il programma crea sul Desktop una nuova cartella con il nome della lista e al termine propone di aprirla. Se hai già esportato la stessa lista, la nuova cartella ha un numero progressivo.
+Apri la lista e scegli **Esporta → Esporta foto**. Il programma crea sul Desktop una nuova cartella con il nome della lista e al termine propone di aprirla. Se hai già esportato la stessa lista, la nuova cartella ha un numero progressivo.
 
 Ogni file riporta la posizione e il nome del look. Una foto usata in più look viene salvata per ciascuna posizione. I segnaposto **NEW LOOK** e le immagini dei cartellini sono esclusi. La lista e le esportazioni precedenti restano intatte.
 
