@@ -26,6 +26,12 @@ Se alcune righe sono incomplete o ambigue, nel registro trovi il totale delle ri
 
 Con **Lista → Carica lista** puoi aprire direttamente un Lookbook già compilato. Se i separatori mancano o ci sono righe vuote in eccesso tra i look, il compilatore riallinea i blocchi riconoscibili nella copia di lavoro, anche quando sono già presenti i fogli tecnici. Il file originale rimane invariato.
 
+## Esportare le foto dei look
+
+Apri la lista e premi **Esporta foto** accanto a **Esporta Excel**. Il programma crea sul Desktop una nuova cartella con il nome della lista e al termine propone di aprirla. Se hai già esportato la stessa lista, la nuova cartella ha un numero progressivo.
+
+Ogni file riporta la posizione e il nome del look. Una foto usata in più look viene salvata per ciascuna posizione. I segnaposto **NEW LOOK** e le immagini dei cartellini sono esclusi. La lista e le esportazioni precedenti restano intatte.
+
 ## Usare il telefono
 
 Apri una lista sul PC e premi **Collega telefono**. Scegli la rete e inquadra il QR con il telefono. Se il browser segnala il certificato locale, confronta indirizzo e impronta SHA-256 con quelli mostrati sul PC prima di proseguire. Il QR dà accesso alla lista e va tenuto privato.
