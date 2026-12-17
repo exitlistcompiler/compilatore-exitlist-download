@@ -28,6 +28,12 @@ Se alcune righe sono incomplete o ambigue, nel registro trovi il totale delle ri
 
 Con **Lista → Carica lista** puoi aprire direttamente un Lookbook già compilato. Se i separatori mancano o ci sono righe vuote in eccesso tra i look, il compilatore riallinea i blocchi riconoscibili nella copia di lavoro, anche quando sono già presenti i fogli tecnici. Il file originale rimane invariato.
 
+## Aggiornare le foto e rinominare i look
+
+Se vedi ancora una vecchia foto nella galleria, premi **Aggiorna**. L’app rilegge il file Excel e ricrea le miniature. Il comando è disponibile anche nella pagina aperta sul telefono.
+
+Per ripristinare i nomi dopo un riordino, premi prima **Salva ordine**, poi **Rinomina tutti**. Dopo la conferma, il primo look si chiamerà `LOOK_1`, il secondo `LOOK_2` e così via. Anche i titoli personalizzati e quelli dei look vuoti vengono sostituiti. Le foto e gli articoli rimangono al loro posto. Con **Indietro** puoi ripristinare tutti i titoli precedenti in un solo passaggio.
+
 ## Gestire le fonti e confermare i verdi
 
 Apri **Catalogo** per vedere i file in uso. Seleziona un file e scegli **Rimuovi dal database** per disattivare quella fonte e le aggiunte manuali associate. L’originale e le liste restano intatti. Puoi annullare con **Indietro**. Dopo una modifica al catalogo, ripeti **Controlla codici**.
